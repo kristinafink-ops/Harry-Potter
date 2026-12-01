@@ -44,9 +44,9 @@ main,header,nav,footer{position:relative;z-index:2}
 header{padding:clamp(14px,2.4vw,24px) 0 8px}
 .top{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
 h1{font:700 clamp(32px,4.4vw,48px)/1.05 "Cormorant Garamond",Georgia,serif;margin:0;color:var(--gold);text-wrap:balance;text-shadow:0 0 24px #e8c26a55}
-.badge{align-self:flex-end;flex:none;display:inline-flex;flex-direction:column;align-items:center;padding:10px 20px 8px;border:1px solid var(--gold2);border-radius:14px;background:linear-gradient(180deg,#2a2160cc,#171036cc);box-shadow:0 0 0 4px #e8c26a14,0 8px 24px #0006;text-align:center}
-.badge small{font-size:13px;color:#d9c79f;letter-spacing:.02em}
-.badge b{font:400 24px/1.2 "Bad Script",cursive;color:var(--gold)}
+.badge{align-self:flex-end;flex:none;display:inline-flex;flex-direction:column;align-items:center;padding:6px 14px 5px;border:1px solid var(--gold2);border-radius:14px;background:linear-gradient(180deg,#2a2160cc,#171036cc);box-shadow:0 0 0 4px #e8c26a14,0 8px 24px #0006;text-align:center}
+.badge small{font-size:11px;color:#d9c79f;letter-spacing:.02em}
+.badge b{font:400 19px/1.2 FinkF,"Marck Script",cursive;color:var(--gold)}
 nav{position:sticky;top:0;z-index:20;background:#0d1330d9;backdrop-filter:blur(8px);border-bottom:1px solid #e8c26a33}
 nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
 nav a{flex:none;color:var(--parch);text-decoration:none;padding:10px 14px;border-radius:999px;font-size:15px;border:1px solid transparent}
@@ -73,7 +73,7 @@ h2.welcome{font:700 clamp(30px,4.4vw,46px)/1.1 "Cormorant Garamond",serif;color:
 .book{margin-top:80px}
 .bookhead{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(18px,4vw,44px);align-items:center;margin-bottom:28px}
 .bookhead.wide{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.bookhead.wide .frame{max-width:760px}
-.bookhead .num{font:400 24px "Bad Script",cursive;color:var(--gold)}
+.bookhead .num{font:400 26px FinkF,"Marck Script",cursive;color:var(--gold)}
 .bookhead h2{font:700 clamp(34px,5vw,54px)/1.05 "Cormorant Garamond",serif;margin:4px 0 10px;color:var(--parch);text-wrap:balance}
 .bookhead p{margin:0;color:#d9cfe9}
 .day{margin:22px 0}
@@ -94,7 +94,7 @@ h2.welcome{font:700 clamp(30px,4.4vw,46px)/1.1 "Cormorant Garamond",serif;color:
 .locked p{margin:0;color:#d4c8ec;font-size:16px}
 .locked .cd{color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
 footer{padding:60px 0 40px;text-align:center;color:#b9aed6;font-size:15px}
-footer b{font:400 24px "Bad Script",cursive;color:var(--gold)}
+footer b{font:400 15px FinkF,"Marck Script",cursive;opacity:.85;color:var(--gold)}
 #letter{position:fixed;inset:0;z-index:100;display:grid;place-items:center;align-content:center;gap:26px;padding:20px;background:radial-gradient(900px 600px at 50% 30%,#2d2370,transparent 70%),linear-gradient(180deg,#0d1330,#1b1446);transition:opacity .9s ease,visibility .9s}
 #letter.gone{opacity:0;visibility:hidden}
 .env{position:relative;width:min(460px,88vw);aspect-ratio:1.55;cursor:pointer;perspective:1200px;outline:none;animation:bob 4s ease-in-out infinite}
@@ -120,7 +120,7 @@ body.locked-scroll{overflow:hidden}
 #demo{position:fixed;right:14px;bottom:14px;z-index:60;background:#0d1330f2;border:1px solid var(--gold2);border-radius:14px;padding:12px 14px;max-width:min(330px,calc(100vw - 28px));font-size:14px;box-shadow:0 10px 30px #000a}
 #demo b,#demo summary{color:var(--gold)}#demo summary{cursor:pointer;font-weight:600;min-height:32px;display:flex;align-items:center}#demo .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 #demo button,#demo input{font:inherit;font-size:16px;min-height:40px;border-radius:8px;border:1px solid var(--gold2);background:#221a55;color:var(--parch);padding:4px 10px}
-@media(max-width:640px){.badge{padding:6px 14px 5px;border-radius:11px}.badge small{font-size:11px}.badge b{font-size:19px}.bookhead{grid-template-columns:minmax(0,1fr)}.bookhead .frame{justify-self:center}.locked{flex-direction:column;text-align:center}.parch table{font-size:14px}}
+@media(max-width:640px){.badge{padding:4px 11px 4px;border-radius:10px}.badge small{font-size:10px}.badge b{font-size:15px}.bookhead{grid-template-columns:minmax(0,1fr)}.bookhead .frame{justify-self:center}.locked{flex-direction:column;text-align:center}.parch table{font-size:14px}}
 
 </style>
 </head>
