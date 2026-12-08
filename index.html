@@ -283,7 +283,7 @@ const dec=s=>new TextDecoder().decode(Uint8Array.from(atob(s.split('').reverse()
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let fake=null;
 /* ---------- Кубок факультетов ---------- */
-const CUP={"houses": {"g": {"name": "Гриффиндор", "c1": "#7a0a0f", "c2": "#d9a62e", "l": "Г"}, "s": {"name": "Слизерин", "c1": "#1d4a2e", "c2": "#c4c9cc", "l": "С"}, "r": {"name": "Когтевран", "c1": "#14245a", "c2": "#b48a4a", "l": "К"}, "h": {"name": "Пуффендуй", "c1": "#e3b23a", "c2": "#2e2620", "l": "П"}}, "snitch": [{"from": "2026-12-04", "to": "2026-12-11", "page": "b1d1"}, {"from": "2026-12-11", "to": "2026-12-18", "page": "b1d3"}], "examUrl": "", "grades": [[10, "Превосходно"], [8, "Выше ожидаемого"], [6, "Удовлетворительно"], [4, "Слабо"], [2, "Отвратительно"], [0, "Тролль"]]};
+const CUP={"houses": {"g": {"name": "Гриффиндор", "c1": "#7a0a0f", "c2": "#d9a62e", "l": "Г"}, "s": {"name": "Слизерин", "c1": "#1d4a2e", "c2": "#c4c9cc", "l": "С"}, "r": {"name": "Когтевран", "c1": "#14245a", "c2": "#b48a4a", "l": "К"}, "h": {"name": "Пуффендуй", "c1": "#e3b23a", "c2": "#2e2620", "l": "П"}}, "snitch": [{"from": "2026-12-04", "to": "2026-12-11", "page": "b1d1"}, {"from": "2026-12-11", "to": "2026-12-18", "page": "b1d3"}], "examUrl": "https://script.google.com/macros/s/AKfycbxwv3xh8uv9CD3jl_VX7IfjzNdZOBLF7EY4V4SC3aKqYsTcRwblYzGpRmBrOFEYgiim/exec", "grades": [[10, "Превосходно"], [8, "Выше ожидаемого"], [6, "Удовлетворительно"], [4, "Слабо"], [2, "Отвратительно"], [0, "Тролль"]]};
 const HK=['g','s','r','h'];
 const LS={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 let house=LS.get('hp_house');if(!CUP.houses[house])house=null;
